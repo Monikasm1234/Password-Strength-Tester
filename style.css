@@ -1,0 +1,138 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+    background-image: url('C:\Users\hp\Downloads.jpeg'); /* Add your image URL here */
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .container {
+    text-align: center;
+    width: 300px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.952); /* Slightly transparent background */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+  }
+  
+  .password-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  
+  input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+  
+  .eye-icon {
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 10px;
+  }
+  
+  .strength {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+  }
+  
+  .strength span {
+    width: 20%;
+    height: 10px;
+    border-radius: 5px;
+    background: #ddd;
+    transition: background 0.3s ease;
+  }
+  
+  .strength span.active {
+    background: #ff4d4d; /* Weak */
+  }
+  
+  .strength span.medium {
+    background: #ffc107; /* Medium */
+  }
+  
+  .strength span.strong {
+    background: #4caf50; /* Strong */
+  }
+  
+  #strength-text {
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+  }
+  
+  #suggestions-box {
+    margin-top: 20px;
+    text-align: left;
+    display: none;
+  }
+  
+  #suggestions-box ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  #suggestions-box li {
+    color: #888;
+    font-size: 14px;
+  }
+  
+  #suggestions-box li.invalid {
+    color: #ff4d4d;
+  }
+  
+  #suggestions-box li.valid {
+    color: #4caf50;
+  }
+  
+  /* Modal Styles */
+  .modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0, 0, 0); /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4); /* Black with opacity */
+    padding-top: 60px;
+  }
+  
+  .modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    text-align: center;
+  }
+  
+  .modal-close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .modal-close:hover,
+  .modal-close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
