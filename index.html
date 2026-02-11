@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Password Strength Checker</h1>
+    
+    <!-- Password Input and Visibility Toggle -->
+    <div class="password-container">
+      <input type="password" id="password" placeholder="Enter your password">
+      <span id="visibility-toggle" class="eye-icon">👁️</span>
+    </div>
+    
+    <!-- Password Strength Indicator -->
+    <div id="strength-indicator" class="strength">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Password Strength Text -->
+    <p id="strength-text"></p>
+    
+    <!-- Password Suggestions Box -->
+    <div id="suggestions-box" class="suggestions-box">
+      <ul id="suggestions-list">
+        <li>Make your password at least 8 characters long.</li>
+        <li>Use a mix of uppercase and lowercase letters.</li>
+        <li>Include numbers in your password.</li>
+        <li>Include special characters (e.g., !, @, #, $).</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Modal for 'Very Strong' password message -->
+  <div id="password-strength-modal" class="modal">
+    <div class="modal-content">
+      <span id="modal-close" class="modal-close">&times;</span>
+      <h2>Your Password is Very Strong!</h2>
+      <p>This password can be used for many applications!</p>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
